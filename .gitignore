@@ -23,3 +23,6 @@ demo_workspace/
 .venv*/
 secrets.toml
 tmp*/
+
+# Private study notes
+/docs/LEARNING_GUIDE.md
